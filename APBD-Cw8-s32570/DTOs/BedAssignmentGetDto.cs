@@ -1,0 +1,10 @@
+﻿namespace APBD_Cw8_s32570.DTOs;
+
+public class BedAssignmentGetDto
+{
+    public int Id { get; set; }
+    public DateTime From { get; set; }
+    public DateTime? To { get; set; }
+
+    public BedGetDto Bed { get; set; } = null!;
+}
